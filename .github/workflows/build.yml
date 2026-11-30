@@ -9,7 +9,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir src_proj
-          unzip -q NXMusic-v1.1.zip -d src_proj
+          unzip -q NXMusic-2.0.zip -d src_proj
           d=$(dirname "$(find src_proj -name settings.gradle.kts | head -n1)")
           echo "PROJ=$d" >> $GITHUB_ENV
       - uses: actions/setup-java@v4
